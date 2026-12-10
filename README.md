@@ -276,11 +276,11 @@ Rust                     1 repo              █░░░░░░░░░░�
 
   ## 📃 Summary
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-2. ℹ️ Labeled issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+1. 🔒 Closed issue [#120](https://github.com/momcilovicluka/lazyrunner/issues/120) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+2. 🔒 Closed issue [#36](https://github.com/momcilovicluka/lazyrunner/issues/36) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
 3. ℹ️ Labeled issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-4. ❗ Opened issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-5. ℹ️ Labeled issue [#121](https://github.com/momcilovicluka/lazyrunner/issues/121) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+4. ℹ️ Labeled issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+5. ℹ️ Labeled issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:cp-->
