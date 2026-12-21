@@ -1,10 +1,10 @@
 ## 👷 Check out what I'm currently working on
 
-- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features (2 days ago)
+- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features (3 days ago)
 - [momcilovicluka/T2I-CNN](https://github.com/momcilovicluka/T2I-CNN) -  (3 months ago)
 - [momcilovicluka/ids-ips-ml](https://github.com/momcilovicluka/ids-ips-ml) -  (7 months ago)
 - [momcilovicluka/Hyprland-dots](https://github.com/momcilovicluka/Hyprland-dots) - Dotfiles for my Arch Hyprland setup. (8 months ago)
-- [momcilovicluka/Wallpapers](https://github.com/momcilovicluka/Wallpapers) - My wallpapers (8 months ago)
+- [momcilovicluka/Wallpapers](https://github.com/momcilovicluka/Wallpapers) - My wallpapers (9 months ago)
 
 ## 🌱 My latest projects
 
@@ -16,7 +16,7 @@
 
 ## 🔭 Latest releases I've contributed to
 
-- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) ([v1.165.1](https://github.com/momcilovicluka/lazyrunner/releases/tag/v1.165.1), 2 days ago) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features
+- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) ([v1.165.1](https://github.com/momcilovicluka/lazyrunner/releases/tag/v1.165.1), 3 days ago) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features
 
 ## 🔨 My recent Pull Requests
 
