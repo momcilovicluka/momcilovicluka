@@ -1,9 +1,9 @@
 ## 👷 Check out what I'm currently working on
 
-- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features (3 days ago)
+- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features (1 day ago)
 - [momcilovicluka/T2I-CNN](https://github.com/momcilovicluka/T2I-CNN) -  (3 months ago)
 - [momcilovicluka/ids-ips-ml](https://github.com/momcilovicluka/ids-ips-ml) -  (7 months ago)
-- [momcilovicluka/Hyprland-dots](https://github.com/momcilovicluka/Hyprland-dots) - Dotfiles for my Arch Hyprland setup. (8 months ago)
+- [momcilovicluka/Hyprland-dots](https://github.com/momcilovicluka/Hyprland-dots) - Dotfiles for my Arch Hyprland setup. (9 months ago)
 - [momcilovicluka/Wallpapers](https://github.com/momcilovicluka/Wallpapers) - My wallpapers (9 months ago)
 
 ## 🌱 My latest projects
@@ -16,7 +16,7 @@
 
 ## 🔭 Latest releases I've contributed to
 
-- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) ([v1.165.1](https://github.com/momcilovicluka/lazyrunner/releases/tag/v1.165.1), 3 days ago) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features
+- [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner) ([v1.168.0](https://github.com/momcilovicluka/lazyrunner/releases/tag/v1.168.0), 1 day ago) - TUI for running APIs and npm frontends side by side, with smart builds, live logs, MCP, migrations, graph, audit, requests and more smart features
 
 ## 🔨 My recent Pull Requests
 
@@ -33,7 +33,7 @@
 
 - [ognjen004028/watchie-talkie](https://github.com/ognjen004028/watchie-talkie) -  (2 weeks ago)
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud. (2 weeks ago)
-- [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws) - 🧠 Laws, Theories, Principles and Patterns for developers and technologists. (2 weeks ago)
+- [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws) - 🧠 Laws, Theories, Principles and Patterns for developers and technologists. (3 weeks ago)
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers  (1 month ago)
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) - Open-source gym &amp; body-weight tracker, now in the App Store (iPhone &#43; Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone. (1 month ago)
 
