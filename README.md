@@ -276,11 +276,11 @@ Rust                     1 repo              █░░░░░░░░░░�
 
   ## 📃 Summary
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#118](https://github.com/momcilovicluka/lazyrunner/issues/118) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-2. 🔒 Closed issue [#121](https://github.com/momcilovicluka/lazyrunner/issues/121) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-3. 🔒 Closed issue [#125](https://github.com/momcilovicluka/lazyrunner/issues/125) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-4. 🔒 Closed issue [#122](https://github.com/momcilovicluka/lazyrunner/issues/122) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-5. 🔒 Closed issue [#124](https://github.com/momcilovicluka/lazyrunner/issues/124) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+1. 🔒 Closed issue [#94](https://github.com/momcilovicluka/lazyrunner/issues/94) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+2. 🔒 Closed issue [#93](https://github.com/momcilovicluka/lazyrunner/issues/93) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+3. 🔒 Closed issue [#91](https://github.com/momcilovicluka/lazyrunner/issues/91) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+4. 🔒 Closed issue [#118](https://github.com/momcilovicluka/lazyrunner/issues/118) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+5. 🔒 Closed issue [#121](https://github.com/momcilovicluka/lazyrunner/issues/121) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:cp-->
