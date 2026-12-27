@@ -276,11 +276,11 @@ Rust                     1 repo              █░░░░░░░░░░�
 
   ## 📃 Summary
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#108](https://github.com/momcilovicluka/lazyrunner/issues/108) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-2. 🗣 Commented on [#95](https://github.com/momcilovicluka/lazyrunner/issues/95#issuecomment-8060621759) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-3. 🔒 Closed issue [#95](https://github.com/momcilovicluka/lazyrunner/issues/95) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-4. 🔒 Closed issue [#94](https://github.com/momcilovicluka/lazyrunner/issues/94) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
-5. 🔒 Closed issue [#93](https://github.com/momcilovicluka/lazyrunner/issues/93) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+1. 🎉 Merged PR [#546](https://github.com/Team-xManager/xManager/pull/546) in [Team-xManager/xManager](https://github.com/Team-xManager/xManager)
+2. 🎉 Merged PR [#545](https://github.com/Team-xManager/xManager/pull/545) in [Team-xManager/xManager](https://github.com/Team-xManager/xManager)
+3. 🔒 Closed issue [#108](https://github.com/momcilovicluka/lazyrunner/issues/108) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+4. 🗣 Commented on [#95](https://github.com/momcilovicluka/lazyrunner/issues/95#issuecomment-8060621759) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
+5. 🔒 Closed issue [#95](https://github.com/momcilovicluka/lazyrunner/issues/95) in [momcilovicluka/lazyrunner](https://github.com/momcilovicluka/lazyrunner)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:cp-->
